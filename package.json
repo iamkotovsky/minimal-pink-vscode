@@ -5,6 +5,9 @@
   "version": "0.0.1",
   "publisher": "kotovsky",
   "icon": "minimal-pink.png",
+  "repository": {
+    "url": "https://github.com/iamkotovsky/minimal-pink-vscode.git"
+  },
   "license": "MIT",
   "engines": {
     "vscode": "^1.90.0"
