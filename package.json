@@ -1,0 +1,43 @@
+{
+  "name": "minimal-pink-vscode",
+  "displayName": "Minimal Pink",
+  "description": "A minimal dark VS Code theme with pink accents extracted from user settings.",
+  "version": "0.0.1",
+  "publisher": "kotovsky",
+  "icon": "minimal-pink.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "pink",
+    "minimal"
+  ],
+  "galleryBanner": {
+    "color": "#1f1d24",
+    "theme": "dark"
+  },
+  "scripts": {
+    "package": "vsce package"
+  },
+  "contributes": {
+    "configurationDefaults": {
+      "terminal.integrated.cursorStyle": "line"
+    },
+    "themes": [
+      {
+        "label": "Minimal Pink",
+        "uiTheme": "vs-dark",
+        "path": "./themes/minimal-pink-color-theme.json"
+      }
+    ]
+  },
+  "extensionKind": [
+    "ui"
+  ]
+}
